@@ -30,16 +30,6 @@ I build software that is scalable, secure, and aligned with real business workfl
   <img src="https://img.shields.io/badge/-System_Integrations-6D28D9?style=flat-square" />
 </p>
 
-## GitHub Overview
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zuhairnasser&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zuhairnasser&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=zuhairnasser&theme=tokyonight&hide_border=true" />
-</p>
-
 ## Technology Stack
 
 ### Backend
@@ -81,18 +71,6 @@ LLM-powered agent that compares contractor monthly PDF reports against system Ex
 
 ### University Registration System
 Rebuild of a legacy PHP/MySQL registration system on .NET and PostgreSQL.
-
-## Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zuhairnasser&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-## GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zuhairnasser&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:312E81&height=100&section=footer" />
